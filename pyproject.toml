@@ -1,0 +1,11 @@
+[project]
+name = "sales-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.34.0",
+    "openai-agents[viz]>=0.15.1",
+    "pydantic>=2.13.3",
+    "pydantic-ai-slim[mcp,openai]>=1.107.0",
+    "python-dotenv>=1.2.2",
+]
